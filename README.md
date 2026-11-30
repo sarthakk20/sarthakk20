@@ -1,116 +1,91 @@
-# Hey there! 👋 I'm Sarthak Sonawane
+# Hey there! I'm Sarthak Sonawane 👋
 
-### Full Stack Developer | Frontend Developer | Tech Enthusiast
+**Computer Engineer · Full-Stack Developer · Creative Technologist**
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;React+%7C+Next.js+%7C+Node.js;Building+Scalable+Web+Applications;Exploring+AI+%26+Modern+Web+Technologies" alt="Typing SVG" />
-</p>
+I build responsive, practical web applications with the MERN stack, Next.js, TypeScript, and modern backend technologies. I enjoy turning ideas into complete products and continuously improving through hands-on projects.
 
-<p align="center">
+<p>
   <a href="https://github.com/sarthakk20">
-    <img src="https://img.shields.io/badge/GitHub-sarthakk20-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-sarthakk20-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <img src="https://img.shields.io/badge/India-Developer-orange?style=for-the-badge&logo=googlemaps&logoColor=white" />
-  <img src="https://img.shields.io/badge/Open%20to-Opportunities-success?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/India-orange?style=for-the-badge&logo=googlemaps&logoColor=white" alt="India" />
+  <img src="https://img.shields.io/badge/Open%20to-Opportunities-success?style=for-the-badge" alt="Open to opportunities" />
 </p>
 
----
+## Featured Work
 
-## 🚀 About Me
+<table>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://github.com/sarthakk20/Saakshi">Saakshi</a></h3>
+      <p>An AI-assisted household ledger that turns UPI messages, receipt photos, and voice notes into shared expenses and fair balances.</p>
+      <p><code>TypeScript</code> <code>AI</code> <code>Full Stack</code></p>
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/sarthakk20/Shop-Easy-E-Commerce">Shop Easy</a></h3>
+      <p>A full-stack e-commerce platform for browsing products and managing a modern shopping experience.</p>
+      <p><code>React</code> <code>Next.js</code> <code>MongoDB</code> <code>TypeScript</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://github.com/sarthakk20/Ai-Trip-Planner">AI Trip Planner</a></h3>
+      <p>A TypeScript application for planning and organizing trips with the help of AI-assisted workflows.</p>
+      <p><code>TypeScript</code> <code>AI</code> <code>Travel</code></p>
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/sarthakk20/Portfolio">Personal Portfolio</a></h3>
+      <p>A responsive portfolio built with Next.js and Tailwind CSS to present projects, skills, and experience.</p>
+      <p><code>Next.js</code> <code>Tailwind CSS</code> <code>TypeScript</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://github.com/sarthakk20/Authentication-using-Next.js">Next.js Authentication</a></h3>
+      <p>An authentication-focused Next.js project exploring protected routes and secure application patterns.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Authentication</code></p>
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/sarthakk20/Blog-App-using-MERN-stack">MERN Blog App</a></h3>
+      <p>A blogging application built with the MERN stack, demonstrating CRUD workflows and a full-stack architecture.</p>
+      <p><code>MongoDB</code> <code>Express</code> <code>React</code> <code>Node.js</code></p>
+    </td>
+  </tr>
+</table>
 
-I'm **Sarthak Sonawane**, a Computer Engineering graduate and aspiring Full Stack Developer passionate about building modern, responsive, and user-friendly web applications.
+## What I Do
 
-I enjoy turning ideas into functional digital products, exploring new technologies, solving problems, and continuously improving my development skills.
+- Build responsive interfaces with React.js and Next.js
+- Develop REST APIs and backend services with Node.js and Express
+- Work with MongoDB, PostgreSQL, Prisma, Supabase, and Firebase
+- Implement authentication, protected routes, and secure application flows
+- Practice data structures and algorithms using C++
+- Explore AI-powered applications and modern developer tools
 
-- 🎓 Completed B.E. in Computer Engineering.
-- 💻 Interested in Full Stack Development and modern web technologies.
-- ⚛️ Focused on React.js, Next.js, TypeScript, and the MERN stack.
-- 🌐 Experienced in building responsive and interactive web applications.
-- 🗄️ Working with databases, REST APIs, authentication, and backend development.
-- 🧠 Practicing Data Structures and Algorithms using C++.
-- 🤖 Exploring AI-powered applications and modern developer tools.
-- 📈 Interested in technology, startups, business, and e-commerce.
-- 📸 Also passionate about photography, videography, and video editing.
-- 🎯 Always learning, building, experimenting, and growing.
-
-**My philosophy:** Learn by building, improve through experimentation, and create products that solve real-world problems.
-
----
-
-## 🛠️ Tech Stack & Tools
-
-### 💻 Programming Languages
+## Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp,js,ts,html,css" />
+  <img src="https://skillicons.dev/icons?i=cpp,js,ts,html,css" alt="Languages" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,materialui" alt="Frontend" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,mysql,postgres" alt="Backend and databases" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,netlify,npm" alt="Tools" />
 </p>
 
-### 🎨 Frontend Development
+## More About Me
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,materialui,bootstrap" />
-</p>
+- 🎓 Computer Engineering graduate
+- 🧠 Actively improving my system design and problem-solving skills
+- 🤖 Interested in AI products, startups, and digital businesses
+- 📸 Passionate about photography, videography, and video editing
+- 🎯 Philosophy: learn by building, improve through experimentation
 
-- React.js
-- Next.js (App Router)
-- TypeScript
-- JavaScript (ES6+)
-- HTML5 & CSS3
-- Tailwind CSS
-- Responsive Web Design
-- Framer Motion
-- React Hook Form
-- Zustand
-- SWR
+## Let's Connect
 
-### ⚙️ Backend Development
+I am always open to opportunities, collaboration, and conversations about software development.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs" />
-</p>
-
-- Node.js
-- Express.js
-- REST API Development
-- API Integration
-- Authentication & Authorization
-- JWT
-- Middleware
-- Socket.io
-- WebRTC
-
-### 🗄️ Databases & Backend Services
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,supabase,prisma,firebase" />
-</p>
-
-- MongoDB
-- PostgreSQL
-- Supabase
-- Prisma ORM
-- Mongoose
-- Firebase
-
-### 🔐 Authentication & Security
-
-- JSON Web Tokens (JWT)
-- bcrypt.js
-- Email Verification
-- Password Reset
-- Protected Routes
-- Supabase Authentication
-- Clerk Authentication
-
-### 🔧 Developer Tools & Platforms
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,netlify,npm" />
-</p>
-
-- Git & GitHub
-- VS Code
-- Postman
-- Vercel
-- Netlify
--
+<a href="https://github.com/sarthakk20?tab=repositories">
+  <img src="https://img.shields.io/badge/View%20My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="View repositories" />
+</a>
