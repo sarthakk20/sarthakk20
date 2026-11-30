@@ -1,358 +1,310 @@
-# Sarthak Sonawane
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=21&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Building+Ideas+Into+Digital+Products;React+%7C+Next.js+%7C+TypeScript;Exploring+AI%2C+Backend+%26+Scalable+Systems" alt="Typing SVG" />
-</p>
+<!-- ===================================================== -->
+<!--                 SARTHAK SONAWANE                      -->
+<!--              GITHUB PROFILE README                    -->
+<!-- ===================================================== -->
 
-<p align="center">
-  <b>Computer Engineering Graduate</b> &nbsp;·&nbsp;
-  <b>Full-Stack Developer</b> &nbsp;·&nbsp;
-  <b>Creative Technologist</b>
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/sarthakk20">
-    <img src="https://img.shields.io/badge/GitHub-sarthakk20-181717?style=flat-square&logo=github" />
-  </a>
-  <img src="https://img.shields.io/badge/India-Developer-7AA2F7?style=flat-square&logo=googlemaps&logoColor=white" />
-  <img src="https://img.shields.io/badge/Open%20to-Collaboration-98C379?style=flat-square" />
-</p>
+<!-- HERO BANNER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F1020,50:7137C8,100:00D4FF&height=220&section=header&text=Sarthak%20Sonawane&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Frontend%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=18&animation=fadeIn" />
 
-<p align="center">
-  <i>Turning ideas into experiences through code, creativity, and curiosity.</i>
-</p>
+<!-- TYPING ANIMATION -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Frontend+Developer+%F0%9F%92%BB;MERN+Stack+Developer+%E2%9A%A1;Building+Modern+Web+Experiences;Turning+Ideas+Into+Clean+UI;Always+Learning.+Always+Building." alt="Typing SVG" />
+</a>
 
----
+<br/>
 
-## `$ whoami`
+<!-- SOCIAL QUICK LINKS -->
+<a href="https://github.com/<YOUR_USERNAME>">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="<PORTFOLIO_URL>">
+  <img src="https://img.shields.io/badge/Portfolio-7137C8?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+<a href="<LINKEDIN_URL>">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:<EMAIL>">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-Hey! I'm **Sarthak Sonawane**, a Computer Engineering graduate passionate about building modern web applications and meaningful digital products.
+<br/><br/>
 
-I enjoy working across the frontend and backend, exploring new technologies, and transforming ideas into functional applications.
+<img src="https://komarev.com/ghpvc/?username=<YOUR_USERNAME>&label=PROFILE%20VIEWS&color=7137C8&style=for-the-badge" alt="Profile Views" />
 
-My development journey revolves around React, Next.js, TypeScript, Node.js, databases, and AI-powered applications.
-
-- 🎓 B.E. in Computer Engineering
-- 💻 Full-stack development enthusiast
-- ⚛️ Building with React.js and Next.js
-- 🔧 Exploring backend architecture and scalable APIs
-- 🧠 Practicing Data Structures & Algorithms in C++
-- 🤖 Interested in AI integrations and intelligent applications
-- 📈 Exploring startups, business, and e-commerce
-- 📸 Photography, videography, and creative editing enthusiast
-
-**Currently:** Building Saakshi, exploring AI-powered workflows, and strengthening my full-stack development skills.
+</div>
 
 ---
 
-## `$ ls ./featured-projects`
+## ✨ About Me
 
-A selection of things I've built, explored, and am currently working on.
+Hey! I'm **Sarthak Sonawane**, a 2026 Computer Engineering graduate from Mumbai, India, passionate about creating modern, responsive, and user-friendly web applications.
+
+I enjoy working across the frontend and backend, transforming ideas into functional digital products, and learning through hands-on development.
+
+- 💻 Focused on **Frontend & Full Stack Development**
+- ⚛️ Building with **React.js, Next.js & TypeScript**
+- 🔧 Exploring **Node.js, Express & REST APIs**
+- 🗄️ Working with **MongoDB, Supabase & modern databases**
+- 🎯 Currently looking for **Frontend / Full Stack Developer opportunities**
+- 🚀 Interested in AI-powered products, startups, and scalable applications
+- 📸 Outside coding: photography, videography, and exploring new places
+
+<br/>
+
+<div align="center">
+
+### 💡 My Developer Mindset
+
+**Learn → Build → Experiment → Improve → Repeat**
+
+</div>
+
+---
+
+## 🧰 Tech Stack
+
+### 🎨 Frontend Development
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark" />
+
+</div>
+
+### ⚙️ Backend Development
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" />
+
+</div>
+
+### 🗄️ Database & Backend Services
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=mongodb,supabase,mysql,postgres&theme=dark" />
+
+</div>
+
+### 🛠️ Tools & Platforms
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,netlify,npm&theme=dark" />
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+<div align="center">
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🏡 Saakshi
+<h3 align="center">✈️ Safarnama</h3>
 
-**AI-Assisted Household Ledger**
+<div align="center">
+<img src="https://img.shields.io/badge/AI-Trip_Planner-7137C8?style=flat-square" />
+</div>
 
-An intelligent household ledger designed to convert UPI messages, receipt images, and voice notes into shared expenses and transparent balances.
+An AI-powered travel planner that helps users create personalized trips based on destination, budget, duration, group size, and interests.
 
-**Highlights**
-- Household creation and collaboration
-- Expense tracking and shared balances
-- Evidence and proposal workflows
-- AI-assisted expense processing
+**Built With**
 
-`Next.js` `TypeScript` `PostgreSQL` `Prisma` `Supabase` `AI`
+<p align="center">
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" />
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+<img src="https://img.shields.io/badge/Convex-EE342F?style=flat-square" />
+<img src="https://img.shields.io/badge/AI-OpenRouter-7137C8?style=flat-square" />
+</p>
 
-<a href="https://github.com/sarthakk20/Saakshi">↗ View Repository</a>
+<div align="center">
 
-<sub>🚧 Currently building</sub>
+<a href="<SAFARNAMA_DEMO_URL>">
+<img src="https://img.shields.io/badge/Live_Demo-00D4FF?style=for-the-badge&logo=vercel&logoColor=black" />
+</a>
+<a href="<SAFARNAMA_REPO_URL>">
+<img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github" />
+</a>
 
-</td>
-<td width="50%" valign="top">
-
-### 🛍️ Shop Easy
-
-**Full-Stack E-commerce Platform**
-
-A modern e-commerce application focused on product browsing and delivering a smooth shopping experience.
-
-**Highlights**
-- Product browsing
-- Modern shopping interface
-- Full-stack application architecture
-- Database integration
-
-`React` `Next.js` `MongoDB` `TypeScript`
-
-<a href="https://github.com/sarthakk20/Shop-Easy-E-Commerce">↗ View Repository</a>
+</div>
 
 </td>
-</tr>
 
-<tr>
 <td width="50%" valign="top">
 
-### ✈️ Safarnama.ai
+<h3 align="center">🔐 Next.js Authentication</h3>
 
-**AI-Powered Trip Planner**
+<div align="center">
+<img src="https://img.shields.io/badge/Full_Stack-Authentication-00D4FF?style=flat-square" />
+</div>
 
-An AI-powered travel planning application that generates personalized trip suggestions based on destination, budget, duration, group size, and interests.
+A secure authentication application featuring user registration, login, email verification, password recovery, and protected routes.
 
-**Highlights**
-- AI-based itinerary generation
-- Personalized travel preferences
-- User authentication
-- Google Places integration
-- API-powered workflows
+**Built With**
 
-`Next.js` `React` `Clerk` `Convex` `OpenRouter` `Tailwind`
+<p align="center">
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+<img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens" />
+<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss" />
+</p>
 
-<a href="https://github.com/sarthakk20/Ai-Trip-Planner">↗ View Repository</a>
+<div align="center">
 
-</td>
-<td width="50%" valign="top">
+<a href="<AUTH_DEMO_URL>">
+<img src="https://img.shields.io/badge/Live_Demo-00D4FF?style=for-the-badge&logo=vercel&logoColor=black" />
+</a>
+<a href="<AUTH_REPO_URL>">
+<img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github" />
+</a>
 
-### 🔐 Authentication Using Next.js
-
-**Secure Authentication System**
-
-A full-stack authentication application featuring secure user registration, email verification, login, and password recovery.
-
-**Highlights**
-- JWT authentication
-- Email verification
-- Forgot password and reset flow
-- Password hashing with bcrypt
-- Protected routes
-- Token expiration handling
-
-`Next.js` `TypeScript` `MongoDB` `JWT` `Tailwind`
-
-<a href="https://github.com/sarthakk20/Authentication-using-Next.js">↗ View Repository</a>
+</div>
 
 </td>
 </tr>
 
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
-### 💼 Personal Portfolio
+<h3 align="center">🛒 Amazon Dashboard Clone</h3>
 
-**Developer Portfolio Website**
+<p align="center">
+<img src="https://img.shields.io/badge/Frontend-E--Commerce-7137C8?style=flat-square" />
+</p>
 
-A personal portfolio designed to showcase my projects, technical skills, education, and development journey.
+A frontend recreation inspired by Amazon's e-commerce experience, focusing on product layouts, navigation, responsive design, and clean UI implementation.
 
-**Highlights**
-- Responsive design
-- Animated UI interactions
-- Project showcase
-- Resume download
-- Contact form integration
+**Built With**
 
-`Next.js` `TypeScript` `Tailwind CSS` `Framer Motion`
+<div align="center">
 
-<a href="https://github.com/sarthakk20/Portfolio">↗ View Repository</a>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/Responsive_Design-00D4FF?style=flat-square" />
 
-</td>
-<td width="50%" valign="top">
+<br/><br/>
 
-### 📝 MERN Blog Application
+<a href="<AMAZON_DEMO_URL>">
+<img src="https://img.shields.io/badge/Live_Demo-00D4FF?style=for-the-badge&logo=netlify&logoColor=black" />
+</a>
+<a href="<AMAZON_REPO_URL>">
+<img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github" />
+</a>
 
-**Full-Stack Blogging Platform**
-
-A blogging application built using the MERN stack to explore full-stack architecture and content management workflows.
-
-**Highlights**
-- CRUD operations
-- React-based interface
-- Backend API integration
-- MongoDB data management
-
-`MongoDB` `Express.js` `React` `Node.js`
-
-<a href="https://github.com/sarthakk20/Blog-App-using-MERN-stack">↗ View Repository</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 🛒 Amazon Landing Page Clone
-
-**E-commerce Frontend**
-
-A frontend recreation inspired by Amazon, developed to strengthen HTML, CSS, JavaScript, and responsive design fundamentals.
-
-**Highlights**
-- Product-oriented layouts
-- Navigation components
-- Responsive design
-- Media queries
-- Custom styling
-
-`HTML5` `CSS3` `JavaScript`
-
-<a href="https://github.com/sarthakk20">↗ Explore Repositories</a>
-
-</td>
-<td width="50%" valign="top">
-
-### 🎙️ Real-Time Voice Chat
-
-**Real-Time Communication**
-
-A voice communication application exploring real-time audio transmission and client-server communication.
-
-**Highlights**
-- WebRTC fundamentals
-- Socket-based communication
-- Real-time application architecture
-- Interactive React interface
-
-`React` `TypeScript` `Node.js` `Socket.io` `WebRTC`
-
-<a href="https://github.com/sarthakk20">↗ Explore Repositories</a>
+</div>
 
 </td>
 </tr>
 </table>
 
----
-
-## `$ cat ./tech-stack.json`
-
-### Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=cpp,js,ts,html,css" />
-</p>
-
-### Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,bootstrap,materialui" />
-</p>
-
-### Backend & Databases
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,postgres,mysql,supabase,prisma,firebase" />
-</p>
-
-### Tools & Platforms
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,netlify,npm" />
-</p>
-
-### Libraries & Technologies
-
-- **State Management:** Zustand, Redux
-- **Data Fetching:** SWR, Axios
-- **UI & Animation:** Framer Motion, Radix UI, Lucide React
-- **Authentication:** JWT, bcrypt.js, Clerk, Supabase Auth
-- **Email Services:** Resend, Mailtrap
-- **AI & APIs:** OpenRouter, Google Places API
-- **Backend Services:** Convex, Arcjet
-- **ORM:** Prisma, Mongoose
+</div>
 
 ---
 
-## `$ git log --achievements`
+## 📊 GitHub Analytics
 
-Not just technologies — these are the milestones that have shaped my development journey.
+<div align="center">
 
-| Milestone | Achievement |
-|---|---|
-| 🎓 Education | Completed B.E. in Computer Engineering |
-| 🌐 Frontend | Built responsive interfaces using React and Next.js |
-| 🔐 Authentication | Implemented email verification, JWT, password reset, and protected routes |
-| 🤖 AI Development | Integrated AI APIs into a personalized trip-planning application |
-| 🗄️ Database | Worked with MongoDB, PostgreSQL, Prisma, and Supabase |
-| 🚀 Deployment | Deployed web projects using platforms such as Vercel and Netlify |
-| 🛒 E-commerce | Explored full-stack shopping experiences and e-commerce development |
-| 🏡 Product Building | Started developing Saakshi, a collaborative household ledger |
-| 🧠 Problem Solving | Practicing Data Structures and Algorithms using C++ |
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=<YOUR_USERNAME>&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=BD93F9&icon_color=00D4FF&text_color=C9D1D9&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=<YOUR_USERNAME>&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=BD93F9&text_color=C9D1D9" />
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=<YOUR_USERNAME>&theme=tokyonight&hide_border=true&background=0D1117&ring=BD93F9&fire=00D4FF&currStreakLabel=BD93F9" />
+
+</div>
 
 ---
 
-## `$ cat ./currently-working-on.md`
+## 📈 Contribution Activity
 
-Things I'm learning and improving:
+<div align="center">
 
-- [x] HTML, CSS, and JavaScript fundamentals
-- [x] React.js and component-based development
-- [x] Next.js and App Router
-- [x] Full-stack authentication workflows
-- [x] REST API integration
-- [ ] Advanced TypeScript
-- [ ] NestJS and backend architecture
-- [ ] Advanced PostgreSQL and database design
-- [ ] System design fundamentals
-- [ ] DSA and problem-solving in C++
-- [ ] AI-powered product development
-- [ ] Testing and production-ready application architecture
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=<YOUR_USERNAME>&bg_color=0D1117&color=BD93F9&line=00D4FF&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" />
+
+</div>
 
 ---
 
-## `$ git stats`
+## 🐍 Contribution Snake
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=sarthakk20&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarthakk20&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=sarthakk20&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
-</p>
+<img src="https://raw.githubusercontent.com/<YOUR_USERNAME>/<YOUR_USERNAME>/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
 
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=sarthakk20&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" />
-</p>
+</div>
 
 ---
 
-## `$ cat ./beyond-code.md`
+## 🎯 Currently Exploring
 
-I believe creativity and technology complement each other.
+<div align="center">
 
-Outside development, I enjoy:
+| Area | Focus |
+|:---|:---|
+| Frontend | Advanced React & Next.js |
+| Backend | Node.js, Express & NestJS |
+| Database | MongoDB & PostgreSQL |
+| Programming | Data Structures & Algorithms in C++ |
+| Architecture | Scalable APIs & System Design |
+| AI | AI-powered applications & LLM integrations |
 
-- 📷 Photography and capturing nature
-- 🎬 Videography and video editing
-- 🌍 Travelling and exploring new places
-- 🎵 Music and creative content
-- 💡 Exploring startups, business models, and e-commerce
-- 🧩 Learning new skills and experimenting with ideas
+</div>
 
 ---
 
-## `$ connect --with-sarthak`
+## 🤝 Let's Connect
 
-I'm always happy to connect with developers, collaborate on interesting projects, exchange ideas, and explore opportunities.
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/sarthakk20">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <!-- Add your LinkedIn profile URL -->
-  <!-- Add your professional email -->
-  <!-- Add your portfolio URL -->
-</p>
+I'm always open to connecting with developers, collaborating on interesting projects, and exploring new opportunities.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sarthakk20&label=PROFILE%20VIEWS&color=7AA2F7&style=flat-square" alt="Profile Views" />
-</p>
+<br/>
 
-<p align="center">
-  <b>Building things. Breaking things. Learning things. 🚀</b>
-</p>
+<a href="https://github.com/<YOUR_USERNAME>">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="<LINKEDIN_URL>">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="<PORTFOLIO_URL>">
+<img src="https://img.shields.io/badge/Portfolio-7137C8?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+<a href="mailto:<EMAIL>">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="<TWITTER_URL>">
+<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
+</a>
 
-<p align="center">
-  <i>"The best way to learn is to build something that matters."</i>
-</p>
+<br/><br/>
+
+### 💬 Let's build something meaningful together!
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:7137C8,100:0F1020&height=120&section=footer" />
+
+**"Code. Create. Collaborate. Repeat."** 🚀
+
+<sub>Designed with ❤️ by Sarthak Sonawane</sub>
+
+</div>
+
+<!-- END OF README -->
