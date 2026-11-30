@@ -273,20 +273,17 @@ I'm always open to connecting with developers, collaborating on interesting proj
 
 <br/>
 
-<a href="https://github.com/<YOUR_USERNAME>">
+<a href="https://github.com/sarthakk20">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-<a href="<LINKEDIN_URL>">
+<a href="https://www.linkedin.com/in/sarthak-sonawane-b5b799283/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="<PORTFOLIO_URL>">
+<a href="https://sarthakk20.vercel.app/">
 <img src="https://img.shields.io/badge/Portfolio-7137C8?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
-<a href="mailto:<EMAIL>">
+<a href="mailto:sarthak20.sonawane@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="<TWITTER_URL>">
-<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
 </a>
 
 <br/><br/>
