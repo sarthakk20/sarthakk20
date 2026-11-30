@@ -1,104 +1,60 @@
-
-<!-- ===================================================== -->
-<!--                 SARTHAK SONAWANE                      -->
-<!--              GITHUB PROFILE README                    -->
-<!-- ===================================================== -->
-
 <div align="center">
 
 <!-- HERO BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F1020,50:7137C8,100:00D4FF&height=220&section=header&text=Sarthak%20Sonawane&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Frontend%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=18&animation=fadeIn" />
+<img width="100%" alt="Sarthak Sonawane" src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,50:EC4899,100:06B6D4&height=230&section=header&text=Sarthak%20Sonawane&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Frontend%20%26%20Full%20Stack%20Developer&descAlignY=58&descSize=20&animation=fadeIn" />
 
 <!-- TYPING ANIMATION -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Frontend+Developer+%F0%9F%92%BB;MERN+Stack+Developer+%E2%9A%A1;Building+Modern+Web+Experiences;Turning+Ideas+Into+Clean+UI;Always+Learning.+Always+Building." alt="Typing SVG" />
-</a>
-
-<br/>
-
-<!-- SOCIAL QUICK LINKS -->
-<a href="https://github.com/<YOUR_USERNAME>">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="<PORTFOLIO_URL>">
-  <img src="https://img.shields.io/badge/Portfolio-7137C8?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-<a href="<LINKEDIN_URL>">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:<EMAIL>">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<a href="https://github.com/sarthakk20">
+  <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Frontend+Developer+%F0%9F%92%BB;MERN+Stack+Engineer+%E2%9A%A1;I+turn+ideas+into+clean+UI+%E2%9C%A8;Open+to+work%3A+Frontend+%2F+Full+Stack" />
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=<YOUR_USERNAME>&label=PROFILE%20VIEWS&color=7137C8&style=for-the-badge" alt="Profile Views" />
+<!-- QUICK LINKS -->
+<a href="https://www.linkedin.com/in/sarthak-sonawane-b5b799283/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://sarthakk20.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="mailto:sarthak20.sonawane@gmail.com"><img src="https://img.shields.io/badge/Email-EC4899?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=sarthakk20&label=PROFILE%20VIEWS&color=8B5CF6&style=flat-square" alt="Profile views" />
 
 </div>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:8B5CF6,50:EC4899,100:06B6D4&height=3" alt="" />
 
 ## ✨ About Me
 
-Hey! I'm **Sarthak Sonawane**, a 2026 Computer Engineering graduate from Mumbai, India, passionate about creating modern, responsive, and user-friendly web applications.
+Hey, I'm **Sarthak** 👋, a 2026 Computer Engineering graduate from **Mumbai, India**. I build fast, responsive, user-friendly web apps, from pixel-perfect UI to the APIs behind it.
 
-I enjoy working across the frontend and backend, transforming ideas into functional digital products, and learning through hands-on development.
-
-- 💻 Focused on **Frontend & Full Stack Development**
-- ⚛️ Building with **React.js, Next.js & TypeScript**
-- 🔧 Exploring **Node.js, Express & REST APIs**
-- 🗄️ Working with **MongoDB, Supabase & modern databases**
-- 🎯 Currently looking for **Frontend / Full Stack Developer opportunities**
-- 🚀 Interested in AI-powered products, startups, and scalable applications
-- 📸 Outside coding: photography, videography, and exploring new places
-
-<br/>
+- 💻 Focused on **Frontend & Full Stack (MERN)** development
+- ⚛️ Building with **React, Next.js & TypeScript**
+- 🗄️ Working with **Node.js, Express, MongoDB & Supabase**
+- 🎯 **Currently looking for Frontend / Full Stack developer roles**
+- ⚡ Fun fact: I like polishing the small UI details most people never notice
 
 <div align="center">
 
-### 💡 My Developer Mindset
-
-**Learn → Build → Experiment → Improve → Repeat**
+**Learn → Build → Break → Improve → Repeat**
 
 </div>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:8B5CF6,50:EC4899,100:06B6D4&height=3" alt="" />
 
 ## 🧰 Tech Stack
 
-### 🎨 Frontend Development
-
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark" />
+| | |
+|:--|:--|
+| **🎨 Frontend** | <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" alt="Frontend" /> |
+| **⚙️ Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend" /> |
+| **🗄️ Database** | <img src="https://skillicons.dev/icons?i=mongodb,supabase" alt="Database" /> |
+| **🛠️ Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel" alt="Tools" /> |
 
 </div>
 
-### ⚙️ Backend Development
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" />
-
-</div>
-
-### 🗄️ Database & Backend Services
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=mongodb,supabase,mysql,postgres&theme=dark" />
-
-</div>
-
-### 🛠️ Tools & Platforms
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,netlify,npm&theme=dark" />
-
-</div>
-
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:8B5CF6,50:EC4899,100:06B6D4&height=3" alt="" />
 
 ## 🚀 Featured Projects
 
@@ -106,103 +62,45 @@ I enjoy working across the frontend and backend, transforming ideas into functio
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top" align="center">
 
-<h3 align="center">✈️ Safarnama</h3>
-
-<div align="center">
-<img src="https://img.shields.io/badge/AI-Trip_Planner-7137C8?style=flat-square" />
-</div>
-
-An AI-powered travel planner that helps users create personalized trips based on destination, budget, duration, group size, and interests.
-
-**Built With**
-
-<p align="center">
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" />
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-<img src="https://img.shields.io/badge/Convex-EE342F?style=flat-square" />
-<img src="https://img.shields.io/badge/AI-OpenRouter-7137C8?style=flat-square" />
-</p>
-
-<div align="center">
-
-<a href="<SAFARNAMA_DEMO_URL>">
-<img src="https://img.shields.io/badge/Live_Demo-00D4FF?style=for-the-badge&logo=vercel&logoColor=black" />
-</a>
-<a href="<SAFARNAMA_REPO_URL>">
-<img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github" />
-</a>
-
-</div>
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3 align="center">🔐 Next.js Authentication</h3>
-
-<div align="center">
-<img src="https://img.shields.io/badge/Full_Stack-Authentication-00D4FF?style=flat-square" />
-</div>
-
-A secure authentication application featuring user registration, login, email verification, password recovery, and protected routes.
-
-**Built With**
-
-<p align="center">
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens" />
-<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss" />
-</p>
-
-<div align="center">
-
-<a href="<AUTH_DEMO_URL>">
-<img src="https://img.shields.io/badge/Live_Demo-00D4FF?style=for-the-badge&logo=vercel&logoColor=black" />
-</a>
-<a href="<AUTH_REPO_URL>">
-<img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github" />
-</a>
-
-</div>
-
-</td>
-</tr>
-
-<tr>
-<td colspan="2" valign="top">
-
-<h3 align="center">🛒 Amazon Dashboard Clone</h3>
-
-<p align="center">
-<img src="https://img.shields.io/badge/Frontend-E--Commerce-7137C8?style=flat-square" />
-</p>
-
-A frontend recreation inspired by Amazon's e-commerce experience, focusing on product layouts, navigation, responsive design, and clean UI implementation.
-
-**Built With**
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/Responsive_Design-00D4FF?style=flat-square" />
-
+<h3>✈️ Safarnama</h3>
+<sub>AI trip planner that builds personalized itineraries from your budget, dates and interests.</sub>
 <br/><br/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind" />
+<img src="https://img.shields.io/badge/AI_API-8B5CF6?style=flat-square" alt="AI API" />
+<br/><br/>
+<a href="https://ai-trip-planner-xi-jet.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-8B5CF6?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+<a href="https://github.com/sarthakk20/Ai-Trip-Planner"><img src="https://img.shields.io/badge/Source_Code-EC4899?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
 
-<a href="<AMAZON_DEMO_URL>">
-<img src="https://img.shields.io/badge/Live_Demo-00D4FF?style=for-the-badge&logo=netlify&logoColor=black" />
-</a>
-<a href="<AMAZON_REPO_URL>">
-<img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github" />
-</a>
+</td>
+<td width="33%" valign="top" align="center">
 
-</div>
+<h3>🔐 Next.js Auth</h3>
+<sub>Full-stack authentication app with sign-up, login and protected routes.</sub>
+<br/><br/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind" />
+<br/><br/>
+<a href="https://auth-next-js-pi.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-8B5CF6?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+<a href="https://github.com/sarthakk20/Authentication-using-Next.js"><img src="https://img.shields.io/badge/Source_Code-EC4899?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
+
+</td>
+<td width="33%" valign="top" align="center">
+
+<h3>🛒 Amazon Dashboard</h3>
+<sub>Responsive e-commerce dashboard clone focused on layout, navigation and clean UI.</sub>
+<br/><br/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+<br/><br/>
+<a href="https://regal-naiad-4319e2.netlify.app/"><img src="https://img.shields.io/badge/Live_Demo-8B5CF6?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+<a href="https://github.com/sarthakk20/AmazonLandingPage"><img src="https://img.shields.io/badge/Source_Code-EC4899?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
 
 </td>
 </tr>
@@ -210,98 +108,77 @@ A frontend recreation inspired by Amazon's e-commerce experience, focusing on pr
 
 </div>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:8B5CF6,50:EC4899,100:06B6D4&height=3" alt="" />
 
-## 📊 GitHub Analytics
+## 📊 GitHub Stats
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=<YOUR_USERNAME>&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=BD93F9&icon_color=00D4FF&text_color=C9D1D9&rank_icon=github" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=<YOUR_USERNAME>&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=06B6D4&text_color=C9D1D9&ring_color=EC4899" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=<YOUR_USERNAME>&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=7C3AED&icon_color=0891B2&text_color=24292F&ring_color=DB2777" />
+  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=<YOUR_USERNAME>&show_icons=true&hide_border=true" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=<YOUR_USERNAME>&layout=compact&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=C9D1D9" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=<YOUR_USERNAME>&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=7C3AED&text_color=24292F" />
+  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=<YOUR_USERNAME>&layout=compact&hide_border=true" />
+</picture>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=<YOUR_USERNAME>&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=BD93F9&text_color=C9D1D9" />
+<br/>
 
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=<YOUR_USERNAME>&theme=tokyonight&hide_border=true&background=0D1117&ring=BD93F9&fire=00D4FF&currStreakLabel=BD93F9" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=sarthakk20&hide_border=true&background=0D1117&ring=8B5CF6&fire=EC4899&currStreakLabel=06B6D4&currStreakNum=C9D1D9&sideNums=C9D1D9&sideLabels=8B5CF6&dates=8B949E" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=sarthakk20&hide_border=true&background=FFFFFF&ring=7C3AED&fire=DB2777&currStreakLabel=0891B2&currStreakNum=24292F&sideNums=24292F&sideLabels=7C3AED&dates=57606A" />
+  <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=<YOUR_USERNAME>&hide_border=true" />
+</picture>
 
 </div>
-
----
 
 ## 📈 Contribution Activity
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=<YOUR_USERNAME>&bg_color=0D1117&color=BD93F9&line=00D4FF&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=sarthakk20&bg_color=0D1117&color=8B5CF6&line=06B6D4&point=EC4899&area=true&area_color=8B5CF6&hide_border=true&custom_title=Contribution%20Activity" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=sarthakk20&bg_color=FFFFFF&color=7C3AED&line=0891B2&point=DB2777&area=true&area_color=7C3AED&hide_border=true&custom_title=Contribution%20Activity" />
+  <img width="100%" alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=sarthakk20&hide_border=true" />
+</picture>
 
 </div>
-
----
 
 ## 🐍 Contribution Snake
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/<YOUR_USERNAME>/<YOUR_USERNAME>/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sarthakk20/sarthakk20/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sarthakk20/sarthakk20/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/<YOUR_USERNAME>/sarthakk20/output/github-contribution-grid-snake.svg" />
+</picture>
 
 </div>
 
----
-
-## 🎯 Currently Exploring
-
-<div align="center">
-
-| Area | Focus |
-|:---|:---|
-| Frontend | Advanced React & Next.js |
-| Backend | Node.js, Express & NestJS |
-| Database | MongoDB & PostgreSQL |
-| Programming | Data Structures & Algorithms in C++ |
-| Architecture | Scalable APIs & System Design |
-| AI | AI-powered applications & LLM integrations |
-
-</div>
-
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:8B5CF6,50:EC4899,100:06B6D4&height=3" alt="" />
 
 ## 🤝 Let's Connect
 
 <div align="center">
 
-I'm always open to connecting with developers, collaborating on interesting projects, and exploring new opportunities.
+Open to collaborations, internships and full-time Frontend / Full Stack roles.
 
 <br/>
 
-<a href="https://github.com/sarthakk20">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/sarthak-sonawane-b5b799283/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://sarthakk20.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-7137C8?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-<a href="mailto:sarthak20.sonawane@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+<a href="https://www.linkedin.com/in/sarthak-sonawane-b5b799283/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://sarthakk20.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="mailto:sarthak20.sonawane@gmail.com"><img src="https://img.shields.io/badge/Email-EC4899?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <br/><br/>
 
-### 💬 Let's build something meaningful together!
+**💬 Let's build something great together.**
+
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:EC4899,100:8B5CF6&height=110&section=footer" />
+
+<sub>“Code. Create. Collaborate. Repeat.” 🚀</sub>
 
 </div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:7137C8,100:0F1020&height=120&section=footer" />
-
-**"Code. Create. Collaborate. Repeat."** 🚀
-
-<sub>Designed with ❤️ by Sarthak Sonawane</sub>
-
-</div>
-
-<!-- END OF README -->
