@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- HERO BANNER -->
-<img width="100%" alt="Sarthak Sonawane" src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,50:EC4899,100:06B6D4&height=230&section=header&text=Sarthak%20Sonawane&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Frontend%20%26%20Full%20Stack%20Developer&descAlignY=58&descSize=20&animation=fadeIn" />
+<img width="100%" alt="Sarthak Sonawane" src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,50:EC4899,100:06B6D4&height=230&section=header&text=Sarthak%20Sonawane&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Frontend%20and%20Full%20Stack%20Developer&descAlignY=58&descSize=20&animation=fadeIn" />
 
 <!-- TYPING ANIMATION -->
 <a href="https://github.com/sarthakk20">
@@ -115,14 +115,14 @@ Hey, I'm **Sarthak** 👋, a 2026 Computer Engineering graduate from **Mumbai, I
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=<YOUR_USERNAME>&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=06B6D4&text_color=C9D1D9&ring_color=EC4899" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=<YOUR_USERNAME>&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=7C3AED&icon_color=0891B2&text_color=24292F&ring_color=DB2777" />
-  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=<YOUR_USERNAME>&show_icons=true&hide_border=true" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=sarthakk20&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=06B6D4&text_color=C9D1D9&ring_color=EC4899" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=sarthakk20&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=7C3AED&icon_color=0891B2&text_color=24292F&ring_color=DB2777" />
+  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=sarthakk20&show_icons=true&hide_border=true" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=<YOUR_USERNAME>&layout=compact&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=C9D1D9" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=<YOUR_USERNAME>&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=7C3AED&text_color=24292F" />
-  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=<YOUR_USERNAME>&layout=compact&hide_border=true" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sarthakk20&layout=compact&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=C9D1D9" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sarthakk20&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=7C3AED&text_color=24292F" />
+  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarthakk20&layout=compact&hide_border=true" />
 </picture>
 
 <br/>
@@ -139,11 +139,7 @@ Hey, I'm **Sarthak** 👋, a 2026 Computer Engineering graduate from **Mumbai, I
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=sarthakk20&bg_color=0D1117&color=8B5CF6&line=06B6D4&point=EC4899&area=true&area_color=8B5CF6&hide_border=true&custom_title=Contribution%20Activity" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=sarthakk20&bg_color=FFFFFF&color=7C3AED&line=0891B2&point=DB2777&area=true&area_color=7C3AED&hide_border=true&custom_title=Contribution%20Activity" />
-  <img width="100%" alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=sarthakk20&hide_border=true" />
-</picture>
+<img width="100%" alt="Contribution chart" src="https://ghchart.rshah.org/8B5CF6/sarthakk20" />
 
 </div>
 
@@ -154,7 +150,7 @@ Hey, I'm **Sarthak** 👋, a 2026 Computer Engineering graduate from **Mumbai, I
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sarthakk20/sarthakk20/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sarthakk20/sarthakk20/output/github-contribution-grid-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/<YOUR_USERNAME>/sarthakk20/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/sarthakk20/sarthakk20/output/github-contribution-grid-snake.svg" />
 </picture>
 
 </div>
